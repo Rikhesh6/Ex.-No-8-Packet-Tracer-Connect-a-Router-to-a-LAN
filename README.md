@@ -1,5 +1,5 @@
 # Ex. No: 8   Packet Tracer: Connect a Router to a LAN
-# Date: ___________
+# Date: 26.11.2026
 ________________________________________<br>
 # Objective
 Configure and verify router LAN/WAN interfaces in Cisco Packet Tracer and test end-to-end connectivity.<br>
@@ -15,7 +15,7 @@ ________________________________________<br>
 •	Copper straight-through cables for LAN links; Serial DCE/DTE cable for WAN link <br>
 ________________________________________<br>
 # Network Topology Diagram
-(Insert your Packet Tracer screenshot showing R1—S1—PC1/PC2 and R2—S2—PC3/PC4, plus R1–R2 Serial link S0/0/0.)<br>
+<img width="1918" height="1197" alt="image" src="https://github.com/user-attachments/assets/01242ec1-f604-4796-a9d0-344fc9d2e4c8" />
 ________________________________________<br>
 Addressing Table (from activity)<br>
 Device	Interface	IP Address	Subnet Mask	Default Gateway<br>
@@ -112,9 +112,18 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on R1 and R2 (after configuration)<br>
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/c2f748bd-4cce-4675-91c6-43434887d45c" />
+
 •	show ip route on R1 and R2<br>
+<img width="1918" height="1193" alt="image" src="https://github.com/user-attachments/assets/193542d1-cc9d-43f5-94ab-fea5b4718f34" />
+
 •	Successful ping PC1 → PC4; R2 → PC2<br>
+<img width="1918" height="1191" alt="image" src="https://github.com/user-attachments/assets/93effe53-8c48-4e97-b3b4-07bf386f79d2" />
+<img width="1917" height="1197" alt="image" src="https://github.com/user-attachments/assets/36bdbe77-7f74-41e8-ba12-e304a7f6912a" />
+
 •	Interface up messages after no shutdown on each link <br>
+<img width="1918" height="1193" alt="image" src="https://github.com/user-attachments/assets/98fb95da-c273-435f-8711-a1e476386a17" />
+
 ________________________________________<br>
 # Result
 R1 and R2 were configured with correct IPv4 addresses and interface descriptions, links were brought up, routing tables showed connected networks, and end-to-end connectivity between PCs across the WAN link was verified using pings. The configurations were saved to NVRAM for persistence.<br>
